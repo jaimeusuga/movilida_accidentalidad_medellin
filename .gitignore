@@ -1,0 +1,23 @@
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Variables de entorno
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pruebas y calidad
+.pytest_cache/
+.ruff_cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
