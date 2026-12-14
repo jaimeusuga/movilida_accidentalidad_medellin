@@ -1,0 +1,9 @@
+paths:
+  festivos_raw_dir: "data/bronze/raw_csv/festivos"
+  incidentes_raw_dir: "data/bronze/raw_csv/incidentes"
+  clima_raw_dir: "data/bronze/raw_csv/clima"
+
+outputs:
+  festivos_bronze: "data/bronze/festivos_colombia.parquet"
+  incidentes_bronze: "data/bronze/incidentes_medellin.parquet"
+  clima_bronze: "data/bronze/clima_medellin.parquet"
